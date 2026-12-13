@@ -2,13 +2,13 @@
 
 This repository contains a collection of small, standalone HTML projects created while practicing concepts from freeCodeCamp's Responsive Web Design curriculum. Each page demonstrates a different kind of web interface, from a product landing page to a technical documentation layout.
 
-The projects are individual HTML files in the repository root; there is no shared application, build system, or package installation step.
+Each project has its own folder containing an `index.html` entry point. There is no shared application, build system, or package installation step.
 
 ## Projects
 
 ### Product Landing Page
 
-**File:** [`Product-Landing-Page.html`](./Product-Landing-Page.html)
+**File:** [`Product-Landing-Page/index.html`](./Product-Landing-Page/index.html)
 
 A sample landing page for **NovaSound** headphones. It introduces product features, embeds a YouTube product demo, and includes an email subscription form. The page uses semantic sections and navigation links that jump to the features, demo, and signup areas.
 
@@ -16,27 +16,27 @@ The subscription form is configured to submit to freeCodeCamp's email-submit end
 
 ### Technical Documentation Page
 
-**File:** [`Technical-Documentation-Page.html`](./Technical-Documentation-Page.html)
+**File:** [`Technical-Documentation-Page/index.html`](./Technical-Documentation-Page/index.html)
 
 A documentation-style page introducing core web development topics: HTML, CSS, JavaScript, and deployment. It has a navigation menu linking to each documentation section and includes short examples of markup, CSS rules, JavaScript, and Git commands.
 
 ### Survey Form
 
-**File:** [`servey-form.html`](./servey-form.html)
+**File:** [`Survey-Form/index.html`](./Survey-Form/index.html)
 
 A themed feedback form for a fictional space voyage. It demonstrates common form controls, including required text and email inputs, a number field with a range, a dropdown, radio buttons, checkboxes, and a comments area.
 
-The filename is spelled `servey-form.html` in the repository. The form currently has no submission endpoint or client-side handling, so it is a visual and HTML form-controls example rather than a working data-collection service.
+The form currently has no submission endpoint or client-side handling, so it is a visual and HTML form-controls example rather than a working data-collection service.
 
 ### Playing Cards
 
-**File:** [`Page-of-Playing-Cards.html`](./Page-of-Playing-Cards.html)
+**File:** [`Page-of-Playing-Cards/index.html`](./Page-of-Playing-Cards/index.html)
 
 A small playing-card display containing three sample cards: the ace of spades, king of hearts, and queen of diamonds. The page's HTML separates card corners and center suit symbols into elements that can be styled into a card layout.
 
 ### Book Inventory
 
-**File:** [`Book-Inventory-App.html`](./Book-Inventory-App.html)
+**File:** [`Book-Inventory-App/index.html`](./Book-Inventory-App/index.html)
 
 A static book inventory table with sample titles, authors, categories, reading statuses, and rating indicators. It provides example data for books that are read, in progress, or still to be read; it does not currently include interactive inventory management.
 
@@ -44,12 +44,17 @@ A static book inventory table with sample titles, authors, categories, reading s
 
 ```text
 .
-├── Book-Inventory-App.html
-├── Page-of-Playing-Cards.html
-├── Product-Landing-Page.html
-├── README.md
-├── Technical-Documentation-Page.html
-└── servey-form.html
+├── Book-Inventory-App/
+│   └── index.html
+├── Page-of-Playing-Cards/
+│   └── index.html
+├── Product-Landing-Page/
+│   └── index.html
+├── Survey-Form/
+│   └── index.html
+├── Technical-Documentation-Page/
+│   └── index.html
+└── README.md
 ```
 
 ## Technologies and features
@@ -63,7 +68,7 @@ These are static examples. No JavaScript application, backend, package manager, 
 
 ## Previewing the projects
 
-Open any of the HTML files directly in a modern web browser. For example, open `Product-Landing-Page.html` to preview the landing page. A local static-file server can also be used if preferred.
+Open a project's `index.html` directly in a modern web browser. For example, open `Product-Landing-Page/index.html` to preview the landing page. A local static-file server can also be used if preferred.
 
 ## Styling and current limitations
 
