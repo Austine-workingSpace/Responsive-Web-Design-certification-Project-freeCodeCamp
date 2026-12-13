@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Documentation - Web Dev Basics</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav id="navbar">
+        <header>Web Dev Documentation</header>
+        <a class="nav-link" href="#Introduction">Introduction</a>
+        <a class="nav-link" href="#HTML_Basics">HTML Basics</a>
+        <a class="nav-link" href="#CSS_Fundamentals">CSS Fundamentals</a>
+        <a class="nav-link" href="#JavaScript_Basics">JavaScript Basics</a>
+        <a class="nav-link" href="#Deployment_Steps">Deployment Steps</a>
+    </nav>
+
+    <main id="main-doc">
+        <section class="main-section" id="Introduction">
+            <header>Introduction</header>
+            <p>Welcome to this technical documentation designed to guide you through the absolute essentials of modern web development. Whether you are building your very first website or refining your skills, understanding the core trio of technologies—HTML, CSS, and JavaScript—is crucial.</p>
+            <p>Modern web development emphasizes semantic markup, clean styling, and interactive scripting. By mastering these concepts, you will be well-equipped to create responsive, accessible, and performant web applications that load quickly on any device.</p>
+            <p>Let's dive into the first foundational layer of building for the web: HyperText Markup Language.</p>
+        </section>
+
+        <section class="main-section" id="HTML_Basics">
+            <header>HTML Basics</header>
+            <p>HTML (HyperText Markup Language) is the standard language used to create the structure and content of a web page. It consists of various elements and tags that tell the browser how to display your text, images, and other forms of media.</p>
+            <p>Every standard HTML document begins with a document type declaration and html root tags. Here is a brief look at the foundational boilerplate you will use:</p>
+            <code>
+                &lt;!DOCTYPE html&gt;<br>
+                &lt;html lang="en"&gt;<br>
+                &lt;head&gt;<br>
+                &nbsp;&nbsp;&lt;title&gt;My Page&lt;/title&gt;<br>
+                &lt;/head&gt;<br>
+                &lt;body&gt;<br>
+                &nbsp;&nbsp;&lt;h1&gt;Hello World&lt;/h1&gt;<br>
+                &lt;/body&gt;<br>
+                &lt;/html&gt;
+            </code>
+            <p>Once you structure your text, you will often want to display lists or steps. Unordered and ordered lists are great for this purpose:</p>
+            <ul>
+                <li><code>&lt;ul&gt;</code> for unordered lists.</li>
+                <li><code>&lt;ol&gt;</code> for ordered lists.</li>
+                <li><code>&lt;li&gt;</code> for individual list items.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="CSS_Fundamentals">
+            <header>CSS Fundamentals</header>
+            <p>Cascading Style Sheets (CSS) is the language used for styling and designing the layout of your HTML documents. It controls typography, colors, spacing, and responsive design features.</p>
+            <p>CSS is applied using rulesets that consist of a selector and a declaration block. The selector targets the HTML elements you want to style, while the declarations apply the visual rules.</p>
+            <p>Consider the following simple CSS rule that styles the background of a body element:</p>
+            <code>
+                body {<br>
+                &nbsp;&nbsp;background-color: #f4f4f9;<br>
+                &nbsp;&nbsp;font-family: sans-serif;<br>
+                }
+            </code>
+            <p>When working with styles, there are several key concepts you should commit to memory:</p>
+            <ul>
+                <li>The Box Model (margin, border, padding, and content).</li>
+                <li>Flexbox for responsive layouts.</li>
+                <li>CSS Grid for two-dimensional layouts.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="JavaScript_Basics">
+            <header>JavaScript Basics</header>
+            <p>JavaScript is a powerful, dynamic programming language that adds interactivity, complex logic, and dynamic behaviors to web pages. When combined with HTML and CSS, JavaScript forms the cornerstone of modern web application development.</p>
+            <p>With JavaScript, you can manipulate the Document Object Model (DOM), handle user events like clicks and keystrokes, and communicate with external servers using asynchronous programming.</p>
+            <p>Here is a quick example of a JavaScript function that outputs a greeting to the web console:</p>
+            <code>
+                function greetUser(name) {<br>
+                &nbsp;&nbsp;console.log("Welcome to web development, " + name + "!");<br>
+                }<br>
+                greetUser("Developer");
+            </code>
+            <p>When programming in JavaScript, you will frequently utilize built-in structures to control the flow of your application. These include:</p>
+            <ul>
+                <li>Variables (let, const) to store data.</li>
+                <li>Functions to group blocks of reusable code.</li>
+                <li>Conditionals (if/else statements) to perform different actions based on different rules.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Deployment_Steps">
+            <header>Deployment Steps</header>
+            <p>Once your website or application is fully written and tested locally, it is time to deploy it to the internet so users around the world can access it. Deployment involves pushing your files to a cloud hosting platform.</p>
+            <p>Before deploying your code, you should run a final check to ensure all links work, media queries format correctly on mobile screens, and there are no syntax errors holding you back.</p>
+            <p>The general workflow for a basic deployment involves:</p>
+            <code>
+                # Initialize git repository<br>
+                git init<br>
+                # Commit your files<br>
+                git commit -m "Initial commit"<br>
+                # Push to your hosting provider
+            </code>
+            <p>There are many beginner-friendly hosting platforms available for static sites. Popular choices in the web development community include:</p>
+            <ul>
+                <li>GitHub Pages</li>
+                <li>Netlify</li>
+                <li>Vercel</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
